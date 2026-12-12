@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-11 19:40",
- "latest": "2026-12-10",
+ "updated": "2026-12-12 19:55",
+ "latest": "2026-12-11",
  "panels": {
   "M1": {
    "title": "美股长期估值偏离（纳指·10年·实际价格）",
    "group": "估值",
-   "asof": "2026-12-10",
+   "asof": "2026-12-11",
    "type": "line",
-   "current": 52.29,
-   "pct": 56.3,
+   "current": 53.88,
+   "pct": 57.6,
    "unit": "%",
    "verdict": null,
    "howto": ">+20% 长期偏贵、<-20% 长期低位；实际价格已剔除通胀，跨年代可比（长历史用纳指代理）。"
@@ -16,10 +16,10 @@
   "M2": {
    "title": "S&P500 偏离五年均线",
    "group": "估值",
-   "asof": "2026-12-09",
+   "asof": "2026-12-11",
    "type": "line",
-   "current": 33.48,
-   "pct": 47.1,
+   "current": 29.86,
+   "pct": 38.9,
    "unit": "%",
    "verdict": null,
    "howto": ">+10% 偏贵；<-20% 历史底部区。偏离度越高越贵。"
@@ -38,9 +38,9 @@
   "M1b": {
    "title": "巴菲特指标（股权市值 / GDP）",
    "group": "估值",
-   "asof": "2026-12-09",
+   "asof": "2026-12-11",
    "type": "line",
-   "current": 233.4,
+   "current": 227.3,
    "pct": 98.6,
    "unit": "%",
    "verdict": null,
@@ -49,10 +49,10 @@
   "M4": {
    "title": "VIX 恐慌指数",
    "group": "情绪 / 风险",
-   "asof": "2026-12-09",
+   "asof": "2026-12-10",
    "type": "line",
-   "current": 20.73,
-   "pct": 66.5,
+   "current": 26.23,
+   "pct": 85.9,
    "unit": "",
    "verdict": null,
    "howto": ">30 市场恐慌；15-20 正常；<15 过度自满，风险积累。"
@@ -60,10 +60,10 @@
   "M5": {
    "title": "信用利差（BAA − 10Y 美债）",
    "group": "情绪 / 风险",
-   "asof": "2026-12-09",
+   "asof": "2026-12-10",
    "type": "line",
-   "current": 1.57,
-   "pct": 11.0,
+   "current": 1.56,
+   "pct": 10.4,
    "unit": "%",
    "verdict": null,
    "howto": "利差走阔=信用收缩、避险升温；>4% 多为危机边缘。"
@@ -71,10 +71,10 @@
   "M6": {
    "title": "收益率曲线倒挂（10Y − 2Y）",
    "group": "情绪 / 风险",
-   "asof": "2026-12-10",
+   "asof": "2026-12-11",
    "type": "line",
-   "current": 0.15,
-   "pct": 18.6,
+   "current": 0.14,
+   "pct": 18.0,
    "unit": "%",
    "verdict": null,
    "howto": "转负=曲线倒挂，历次衰退前都出现，领先 6-18 个月。"
@@ -82,9 +82,9 @@
   "M13": {
    "title": "跨资产相关性（风险偏好切换）",
    "group": "情绪 / 风险",
-   "asof": "2026-12-10",
+   "asof": "2026-12-11",
    "type": "line",
-   "current": -0.13,
+   "current": -0.15,
    "pct": null,
    "unit": "",
    "verdict": null,
@@ -93,10 +93,10 @@
   "M14": {
    "title": "VIX 期限结构（VIX / VIX3M）",
    "group": "情绪 / 风险",
-   "asof": "2026-12-09",
+   "asof": "2026-12-10",
    "type": "line",
-   "current": 0.939,
-   "pct": 76.4,
+   "current": 1.015,
+   "pct": 94.6,
    "unit": "倍",
    "verdict": null,
    "howto": ">1 短端恐慌(期限倒挂)，常伴急跌；<0.85 过度自满。"
@@ -104,10 +104,10 @@
   "M15": {
    "title": "收益率曲线（10Y − 3M）",
    "group": "情绪 / 风险",
-   "asof": "2026-12-10",
+   "asof": "2026-12-11",
    "type": "line",
-   "current": 0.57,
-   "pct": 30.9,
+   "current": 0.51,
+   "pct": 28.8,
    "unit": "%",
    "verdict": null,
    "howto": "<0 倒挂=衰退预警；Fed 常用 10Y-3M 而非 10Y-2Y。"
@@ -126,7 +126,7 @@
   "M7": {
    "title": "全球股市地图（归一化）",
    "group": "全球 / 世界经济",
-   "asof": "2026-12-10",
+   "asof": "2026-12-11",
    "type": "rebase",
    "current": null,
    "pct": null,
@@ -148,7 +148,7 @@
   "M9": {
    "title": "避险资产温度计（黄金/长债/商品）",
    "group": "全球 / 世界经济",
-   "asof": "2026-12-10",
+   "asof": "2026-12-11",
    "type": "rebase",
    "current": null,
    "pct": null,
@@ -291,10 +291,10 @@
   "M18": {
    "title": "5年通胀预期（盈亏平衡）",
    "group": "通胀 / 利率",
-   "asof": "2026-12-10",
+   "asof": "2026-12-11",
    "type": "line",
-   "current": 2.14,
-   "pct": 57.2,
+   "current": 2.09,
+   "pct": 54.3,
    "unit": "%",
    "verdict": null,
    "howto": "市场定价的通胀预期，领先 CPI；>2.5% 预期升温。"
@@ -302,10 +302,10 @@
   "M21": {
    "title": "联邦基金利率（有效）",
    "group": "通胀 / 利率",
-   "asof": "2026-12-09",
+   "asof": "2026-12-10",
    "type": "line",
-   "current": 3.89,
-   "pct": 75.5,
+   "current": 4.14,
+   "pct": 77.0,
    "unit": "%",
    "verdict": null,
    "howto": "政策利率；高位=紧缩、压制风险资产。"
